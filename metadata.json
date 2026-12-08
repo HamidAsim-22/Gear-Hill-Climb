@@ -1,0 +1,6 @@
+{
+  "name": "Ridge Runner",
+  "description": "2D physics hill-climb racing game with multiple vehicles, varied parkour courses, stunt flips, and garage upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
